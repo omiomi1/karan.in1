@@ -1,0 +1,52 @@
+/*
+  This file is primarily for custom styles that Tailwind CSS
+  might not directly offer through utility classes, or for
+  overrides and custom animations.
+*/
+
+/* Basic body styling for scroll behavior */
+body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom scrollbar for a cleaner look (optional) */
+/* Works primarily on Webkit browsers (Chrome, Safari) */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+/* Animations for elements entering the viewport */
+/* These will be controlled by Intersection Observer in script.js */
+.animate-fadeInUp,
+.animate-fadeIn,
+.animate-scaleUp {
+    opacity: 0; /* Start hidden */
+}
+
+/* Specific delay classes (can be added dynamically by JS or set explicitly) */
+.delay-100 { animation-delay: 0.1s; }
+.delay-200 { animation-delay: 0.2s; }
+.delay-300 { animation-delay: 0.3s; }
+.delay-400 { animation-delay: 0.4s; }
+.delay-500 { animation-delay: 0.5s; }
+/* Add more as needed */
+
+/* Mobile menu specific transitions */
+#mobile-menu.menu-open {
+    transform: translateY(0);
+    opacity: 1;
+}
